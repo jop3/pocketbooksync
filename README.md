@@ -15,7 +15,13 @@ A simple Python script to sync EPUB files from a folder to PocketBook Cloud and 
 
 ### On Android (Termux)
 
-1. Install Termux from F-Droid (not Google Play - it's outdated)
+1. Install Termux - **Best options:**
+   - **Recommended**: Download from [GitHub Releases](https://github.com/termux/termux-app/releases)
+     - Get the latest `termux-app_vX.XXX.apk` file
+     - Install the APK (you may need to enable "Install from unknown sources")
+   - **Alternative**: F-Droid repo (may be outdated, but easier to update)
+   - **Don't use**: Google Play version (abandoned, won't work)
+
 2. Update packages and install Python:
    ```bash
    pkg update && pkg upgrade
