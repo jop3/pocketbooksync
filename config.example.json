@@ -1,0 +1,8 @@
+{
+  "pocketbook_email": "your_email@example.com",
+  "pocketbook_password": "your_password",
+  "source_folder": "/storage/emulated/0/Download/epubs",
+  "done_folder": "/storage/emulated/0/Download/epubs_done",
+  "remote_folder": "",
+  "move_after_sync": true
+}
